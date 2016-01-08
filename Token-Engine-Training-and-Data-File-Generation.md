@@ -1,5 +1,3 @@
-Welcome to the math-handwriting-lib wiki!
-
 ## How to generate the CSV data files and training the Java (encog) token engine
 Example command lines
 
